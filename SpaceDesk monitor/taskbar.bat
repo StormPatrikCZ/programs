@@ -13,6 +13,8 @@ start "PŘEPÍNAČ MONIITORŮ" cmd.exe /c "%~dpnx0" samostatne_okno
 exit
 
 :menu
+title SpaceDesk Switcher V0.1.1
+timeout /t 1 >nul
 cls
 echo ================================================
 echo       Takbar For Touchscreen Switcher
